@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- icons library -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- bootstrab library -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <!-- style sheet -->
+    <link rel="stylesheet" href="./style.css">
+    <title>Document</title>
+</head>
+<body>
+    <header class="col-12 py-3 d-flex flex-column justify-content-between">
+        <div class="part-1 container d-flex justify-content-between align-items-center">
+            <img class="col-2" src="./assist/images/logo-investment.png" alt="logo">
+            <nav class="d-flex gap-5 fs-6 fw-bold">
+                <span>Home</span>
+                <span>Pages</span>
+                <span class="text-primary">Contact Us</span>
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </nav>
+        </div>
+        <div class="part-2 container d-flex justify-content-between align-items-center">
+            <h1 class="">Contact Us</h1>
+            <p class="col-6">Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat aute irure dolor</p>
+        </div>
+    </header>
+    <section class="sec1 container col-12 d-flex flex-wrap justify-content-between align-items-center">
+        <div class="card">
+            <div class="icon"><i class="fa-solid fa-mobile-vibrate"></i></div>
+            <h2>Call us</h2>
+            <div>
+                <a href="tel:+12345678910">+1(234)567-8910</a>
+                <br>
+                <a href="tel:+15551234678">+1(555)123-4678</a>
+            </div>
+        </div>
+        <div class="card">
+            <div class="icon"><i class="fa-solid fa-envelope"></i></div>
+            <h2>Email us</h2>
+            <a href="#">hi@company.com</a>
+        </div>
+        <div class="card">
+            <div class="icon"><i class="fa-solid fa-location-dot"></i></div>
+            <h2>Visit us</h2>
+            <a href="#" style="color: black; text-align: center;">14 E 12th St,New York, NY 10007, United States</a>
+        </div>
+    </section>
+    <section class="sec2 col-12 container d-flex justify-content-between align-items-center gap-5">
+        <div class="map col-6">
+            <iframe class="w-100 h-100" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d27513.549225593164!2d31.167779165872!3d30.458952568215956!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x145875f6592ee989%3A0xa0f7a3872335c0ce!2sBanha%2C%20Qism%20Banha%2C%20Banha%2C%20Al-Qalyubia%20Governorate!5e0!3m2!1sen!2seg!4v1755717401133!5m2!1sen!2seg" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+        <form class="col-6 d-flex flex-column gap-2">
+            <h2>Ready to Scale Your Startup Further?</h2>
+            <p>Drop us a line and we’ll get back to you soon!</p>
+            <div class="inputs col-12 d-flex flex-column gap-2">
+                <label for="name">Name</label>
+                <input class="col-12 border-0 border-bottom border-secondary" placeholder="Enter your Name" type="text" name="name" id="name">
+            </div>
+            <div class="inputs col-12 d-flex flex-column gap-2">
+                <label for="email">Email</label>
+                <input class="col-12 border-0 border-bottom border-secondary" placeholder="Enter your Email" type="email" name="email" id="email">
+            </div>
+            <div class="inputs col-12 d-flex flex-column gap-2">
+                <label for="msg">Message</label>
+                <textarea class="col-12 border-0 border-bottom border-secondary" placeholder="Enter your Message" id="msg"></textarea>
+            </div>
+            <div class="inputs col-12 d-flex gap-2">
+                <input type="checkbox" name="" id=""><span>I accept the <a href="#" style="text-decoration: none;">Terms of Service</a></span>
+            </div>
+            <div class="inputs col-12 d-flex flex-column gap-2">
+                <input class="p-3 bg-primary border-0 rounded-4" type="button" value="Submit your request">
+            </div>
+        </form>
+    </section>
+</body> 
+</html>
