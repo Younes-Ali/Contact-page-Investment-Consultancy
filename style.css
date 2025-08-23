@@ -104,10 +104,69 @@ header{
         @media screen and (max-width:1150px) {
             width: 100%;
         }
+        h2{
+            font-size: 33.8823px;
+            font-weight: 700;
+        }
+        p{
+            font-family: "DM Sans";
+            font-size: 18px;
+            font-weight: 700;
+        }
         div{
             text-align: left;
             input,textarea{
-                outline: none;
+            outline: none;
+            }
+        }
+    }
+}
+
+.sec3{
+    color: white;
+    padding: 5rem;
+    a{
+        color: white;
+        text-decoration: none;
+    }
+    a:hover{
+        text-decoration: underline;
+    }
+    ul{
+        list-style: none;
+    }
+    .u{
+        @media screen and (max-width:1150px) {
+            flex-direction: column;
+        }
+        hr{
+            width: 100%;
+            border: 1px solid white;
+        }
+        .l{
+            img{
+                width: 254px;
+            }
+            p{
+                font-size: 27px;
+                font-weight: 700;
+                line-height: 32.4px;
+            }
+        }
+        .l,.m,.r{
+            @media screen and (max-width:1150px) {
+                width: 100%;
+            }
+        }
+    }
+    .d{
+        @media screen and (max-width:1150px) {
+            flex-direction: column;
+            gap: 2rem;
+        }
+        ul{
+            @media screen and (max-width:1150px){
+                font-size: 1rem;
             }
         }
     }
